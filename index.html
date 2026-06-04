@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Espera — Una oferta más antes de terminar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+<script>
+  const _w=console.warn.bind(console);
+  console.warn=(...a)=>{if(a[0]&&String(a[0]).includes('cdn.tailwindcss.com'))return;_w(...a);};
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],heading:['"Space Grotesk"','sans-serif']}}}}</script>
+<style>
+  html,body{background:#0a0a0a;color:#fff;font-family:'Inter',sans-serif;overflow-x:hidden;scroll-behavior:smooth}
+  h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif}
+  .fade-in{opacity:0;transform:translateY(24px);transition:opacity .6s ease-out,transform .6s ease-out}
+  .fade-in.visible{opacity:1;transform:translateY(0)}
+  @keyframes pulseScale{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}.anim-pulse-scale{animation:pulseScale 2s ease-in-out infinite}
+  @keyframes softPulse{0%,100%{opacity:.7}50%{opacity:1}}.anim-soft-pulse{animation:softPulse 2.5s ease-in-out infinite}
+  @keyframes scarcityPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}.anim-scarcity{animation:scarcityPulse 2s ease-in-out infinite}
+  @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+  .shimmer-text{background:linear-gradient(90deg,#a78bfa,#e879f9,#38bdf8,#a78bfa);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 3s linear infinite}
+</style>
+</head>
+<body class="min-h-screen bg-[#0a0a0a] text-white">
+
+<!-- ALERT BANNER -->
+<div class="sticky top-0 z-50 bg-gradient-to-r from-red-600 via-red-500 to-orange-500 py-3 px-4 shadow-lg">
+  <div class="max-w-3xl mx-auto flex items-center justify-center gap-2 text-center">
+    <span class="text-xl animate-pulse">⚠️</span>
+    <p class="text-sm md:text-base font-extrabold">¡ALERTA! Tu compra está siendo procesada, no salgas ni actualices esta página, podría generar cargos dobles en tu tarjeta</p>
+  </div>
+</div>
+
+<!-- STOP -->
+<section class="py-8 px-4">
+  <div class="max-w-2xl mx-auto text-center fade-in">
+    <div class="anim-pulse-scale inline-flex items-center gap-3 bg-red-500/15 border-2 border-red-500/40 rounded-2xl px-6 py-4">
+      <span class="text-4xl">🛑</span>
+      <p class="text-left text-sm md:text-base font-bold text-red-300">
+        <span class="text-yellow-300 italic">Tu orden aún no ha sido completada. Lee esto antes de continuar.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- HERO -->
+<section class="pb-10 px-4">
+  <div class="max-w-3xl mx-auto text-center fade-in">
+    <span class="inline-block mb-4 bg-purple-500/20 text-purple-300 border border-purple-500/30 rounded-full px-4 py-1 text-xs font-bold uppercase tracking-wider">⚡ Oferta única — Solo disponible aquí</span>
+    <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold leading-tight mb-5">
+      Tienes +45,000 diseños.<br/>
+      <span class="shimmer-text">Pero, ¿sabes a quién vendérselos</span><br/>
+      sin regalar tu trabajo?
+    </h1>
+    <p class="text-base md:text-xl text-slate-300 max-w-xl mx-auto leading-relaxed mb-8">
+      El 90% de los sublimadores acumula diseños pero <span class="text-white font-bold underline decoration-red-400 decoration-2 underline-offset-2">no sabe cómo venderlos a clientes nuevos o cobrar más a los actuales</span>. Este sistema resuelve eso en 14 días.
+    </p>
+    <div class="w-full max-w-[180px] sm:max-w-[220px] mx-auto relative mt-6">
+      <div class="absolute -inset-1 bg-purple-500/20 rounded-xl blur-lg"></div>
+      <img src="https://res.cloudinary.com/daijidw3t/image/upload/v1780596606/ChatGPT-Image-4-jun-2026_-13_07_26_ogvwyq.webp" alt="Mockup El Sublimador Rentable" class="relative w-full h-auto drop-shadow-2xl hover:scale-105 transition-transform duration-500 rounded-lg object-contain"/>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN — MUY CORTO (MOVED UP) -->
+<section class="py-12 px-4 bg-[#111111]">
+  <div class="max-w-2xl mx-auto text-center fade-in">
+    <h2 class="text-2xl md:text-3xl font-extrabold mb-6">El problema no son los diseños.<br/><span class="text-red-400">Es no saber a quién vendérselos.</span></h2>
+    <div class="space-y-3 max-w-lg mx-auto text-left">
+      <div class="flex items-start gap-3 text-slate-300 text-sm"><span class="text-red-400 shrink-0 mt-0.5">✗</span><p>Publicas en Instagram y nadie pregunta el precio</p></div>
+      <div class="flex items-start gap-3 text-slate-300 text-sm"><span class="text-red-400 shrink-0 mt-0.5">✗</span><p>Tienes diseños increíbles guardados que nadie ha visto</p></div>
+      <div class="flex items-start gap-3 text-slate-300 text-sm"><span class="text-red-400 shrink-0 mt-0.5">✗</span><p>No sabes cuánto cobrar sin espantar al cliente</p></div>
+      <div class="flex items-start gap-3 text-slate-300 text-sm"><span class="text-red-400 shrink-0 mt-0.5">✗</span><p>Cuando alguien dice "está caro" no sabes qué responder</p></div>
+    </div>
+    <div class="mt-8 bg-[#1a1a1a] border border-purple-500/20 rounded-2xl p-5">
+      <p class="text-base font-bold text-white">El Sublimador Rentable resuelve todo esto.<br/><span class="text-purple-400">Sin un solo peso en publicidad.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT REVEAL — JOURNEY ANIMADO -->
+<style>
+  /* Journey timeline */
+  .journey-wrap { position:relative; max-width:620px; margin:0 auto; }
+  .journey-line {
+    position:absolute; left:31px; top:0; bottom:0; width:2px;
+    background: linear-gradient(180deg, #7c3aed 0%, #a855f7 40%, #d946ef 70%, #7c3aed 100%);
+    background-size: 100% 200%;
+    animation: lineFlow 3s linear infinite;
+  }
+  @keyframes lineFlow { 0%{background-position:0 0} 100%{background-position:0 200%} }
+
+  .journey-item {
+    display:flex; gap:20px; align-items:flex-start;
+    opacity:0; transform:translateX(-20px);
+    transition: opacity .5s ease-out, transform .5s ease-out;
+  }
+  .journey-item.in { opacity:1; transform:translateX(0); }
+
+  .journey-dot {
+    width:64px; height:64px; border-radius:50%; flex-shrink:0;
+    display:flex; align-items:center; justify-content:center;
+    font-size:26px; position:relative; z-index:1;
+    border:2px solid transparent;
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  .journey-dot:hover { transform:scale(1.1); }
+
+  .journey-card {
+    flex:1; border-radius:16px; padding:18px 20px;
+    border:1px solid rgba(255,255,255,0.06);
+    background: rgba(255,255,255,0.03);
+    transition: border-color .3s ease, background .3s ease, transform .3s ease;
+    cursor:default;
+  }
+  .journey-card:hover {
+    border-color: rgba(168,85,247,0.4);
+    background: rgba(168,85,247,0.06);
+    transform: translateX(6px);
+  }
+  .journey-tag {
+    display:inline-block; font-size:10px; font-weight:700;
+    letter-spacing:.08em; text-transform:uppercase;
+    padding:2px 10px; border-radius:100px; margin-bottom:8px;
+  }
+  .journey-card h3 { font-family:'Space Grotesk',sans-serif; font-size:15px; font-weight:800; margin-bottom:4px; color:#fff; }
+  .journey-card p { font-size:13px; color:#94a3b8; line-height:1.55; margin:0; }
+  .journey-card .pro-badge {
+    display:inline-flex; align-items:center; gap:4px;
+    font-size:10px; font-weight:700; color:#fbbf24;
+    background:rgba(251,191,36,.1); border:1px solid rgba(251,191,36,.2);
+    border-radius:100px; padding:2px 8px; margin-top:8px;
+  }
+
+  /* Floating numbers above dots */
+  .journey-num {
+    position:absolute; top:-8px; right:-4px;
+    width:20px; height:20px; border-radius:50%;
+    background:#7c3aed; color:#fff;
+    font-size:10px; font-weight:800;
+    display:flex; align-items:center; justify-content:center;
+  }
+
+  /* Experienced badge */
+  .exp-callout {
+    border:1px solid rgba(251,191,36,.25);
+    background: linear-gradient(135deg, rgba(251,191,36,.05) 0%, rgba(168,85,247,.05) 100%);
+    border-radius:16px; padding:20px 24px;
+    display:flex; align-items:flex-start; gap:14px;
+  }
+</style>
+
+<section class="pb-12 px-4 bg-[#0a0a0a]">
+  <div class="max-w-2xl mx-auto">
+
+    <!-- Removed Callout para sublimadores con experiencia -->
+
+    <!-- Journey title -->
+    <p class="text-center text-xs font-bold text-purple-400 uppercase tracking-widest mb-8 fade-in">Lo que encuentras adentro 👇</p>
+
+    <!-- Journey -->
+    <div class="journey-wrap px-2">
+      <div class="journey-line"></div>
+      <div class="space-y-6" id="journeyItems"></div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+const JOURNEY = [
+  {
+    emoji:'🗺️',
+    bg:'linear-gradient(135deg,#1e1b4b,#312e81)',
+    border:'#4338ca',
+    tag:'Capítulo 1', tagColor:'#818cf8', tagBg:'rgba(99,102,241,.15)',
+    title:'El mapa de tus 6 mejores clientes locales',
+    desc:'No todos los clientes son iguales. Aquí sabes exactamente a quién buscar, dónde encontrarlo y qué decirle — por canal.',
+    pro:'Para los que ya venden: identifica los perfiles de mayor ticket que probablemente no estás atacando.'
+  },
+  {
+    emoji:'💬',
+    bg:'linear-gradient(135deg,#1a1a2e,#16213e)',
+    border:'#6d28d9',
+    tag:'Capítulo 2', tagColor:'#c084fc', tagBg:'rgba(168,85,247,.15)',
+    title:'Scripts exactos de WhatsApp — copia, pega y cierra',
+    desc:'Un mensaje para cada canal, cada situación, cada tipo de cliente. Sin improvisar, sin pensar qué decir, sin perder ventas por no saber cómo arrancar la conversación.',
+    pro:'Para los que ya venden: scripts de seguimiento y reactivación para clientes que compraron una vez y desaparecieron.'
+  },
+  {
+    emoji:'🛡️',
+    bg:'linear-gradient(135deg,#1a0533,#2d1b69)',
+    border:'#7c3aed',
+    tag:'Capítulo 3', tagColor:'#e879f9', tagBg:'rgba(217,70,239,.12)',
+    title:'Las 5 objeciones que te están costando ventas',
+    desc:'"Está caro." "Lo pienso." "Ya tengo proveedor." Respuesta exacta para cada una — sin bajar el precio, sin perder la venta.',
+    pro:'Para los que ya venden: cómo responder cuando un cliente fijo te empieza a regatear.'
+  },
+  {
+    emoji:'📅',
+    bg:'linear-gradient(135deg,#0f172a,#1e1b4b)',
+    border:'#a855f7',
+    tag:'Capítulo 4', tagColor:'#a78bfa', tagBg:'rgba(139,92,246,.12)',
+    title:'El plan de 14 días — qué hacer cada día exactamente',
+    desc:'No teoría. Un protocolo diario: hoy visitas estos lugares, mandas estos mensajes, contactas a estos perfiles. Al día 14 tienes resultados medibles.',
+    pro:'Para los que ya venden: el plan de escala para semana 3 y 4 — sistema de referidos y clientes recurrentes.'
+  },
+  {
+    emoji:'💰',
+    bg:'linear-gradient(135deg,#0a0a1a,#1a1033)',
+    border:'#d946ef',
+    tag:'Capítulo 5', tagColor:'#f0abfc', tagBg:'rgba(232,121,249,.1)',
+    title:'La fórmula exacta de precios para no trabajar gratis',
+    desc:'Cómo calcular tu precio real incluyendo merma, tiempo y costos fijos. El margen mínimo que debes cobrar en LATAM para que el negocio tenga sentido.',
+    pro:'Para los que ya venden: cuándo y cómo subir precios sin perder a tus clientes actuales.'
+  },
+];
+
+document.getElementById('journeyItems').innerHTML = JOURNEY.map((j,i)=>`
+  <div class="journey-item" data-delay="${i*120}">
+    <div class="journey-dot" style="background:${j.bg};border-color:${j.border};box-shadow:0 0 18px ${j.border}40">
+      ${j.emoji}
+      <span class="journey-num">${i+1}</span>
+    </div>
+    <div class="journey-card">
+      <span class="journey-tag" style="color:${j.tagColor};background:${j.tagBg}">${j.tag}</span>
+      <h3>${j.title}</h3>
+      <p>${j.desc}</p>
+    </div>
+  </div>`).join('');
+
+// Staggered entrance on scroll
+const items = document.querySelectorAll('.journey-item');
+const jio = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      const delay = parseInt(e.target.dataset.delay||0);
+      setTimeout(()=> e.target.classList.add('in'), delay);
+      jio.unobserve(e.target);
+    }
+  });
+},{rootMargin:'-60px'});
+items.forEach(el=>jio.observe(el));
+</script>
+
+<!-- SNEAK PEEK VIDEO -->
+<section class="py-12 px-4 bg-[#0a0a0a]">
+  <div class="max-w-xl mx-auto text-center fade-in">
+    <h2 class="text-xl md:text-2xl font-extrabold text-white mb-2">Un vistazo rápido por dentro 👀</h2>
+    <p class="text-purple-300 text-sm mb-8 font-medium">Cero relleno. Un formato rápido de consumir y 100% listo para aplicar hoy.</p>
+    
+    <div class="relative max-w-[280px] mx-auto rounded-3xl overflow-hidden shadow-[0_0_40px_rgba(168,85,247,0.3)] border-4 border-[#1a1a1a] bg-black">
+      <video 
+        src="https://res.cloudinary.com/daijidw3t/video/upload/v1780598689/vide_bmzfrp.mp4" 
+        class="w-full h-auto block"
+        autoplay loop muted playsinline>
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS — solo 2, contundentes -->
+<section class="py-12 px-4 bg-[#111111]">
+  <div class="max-w-2xl mx-auto fade-in">
+    <h2 class="text-xl md:text-2xl font-extrabold text-center mb-6">⭐ Sublimadores que lo aplicaron</h2>
+    <div class="grid sm:grid-cols-2 gap-4">
+      <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+        <div class="text-yellow-400 mb-2 text-sm">★★★★★</div>
+        <p class="text-slate-300 text-sm italic leading-relaxed mb-4">"Tenía miles de diseños de anime guardados y no vendía nada. Usé el script del sistema con tiendas locales de cómics y en 4 días cerré un pedido de 30 tazas y 20 playeras."</p>
+        <p class="font-bold text-white text-xs">— Javier M. <span class="text-slate-500 font-normal">· Colombia 🇨🇴</span></p>
+      </div>
+      <div class="rounded-2xl p-5 bg-white/5 border border-white/10">
+        <div class="text-yellow-400 mb-2 text-sm">★★★★★</div>
+        <p class="text-slate-300 text-sm italic leading-relaxed mb-4">"El script para colegios me funcionó perfecto. En el día 6 ya tenía confirmado un pedido de 45 camisetas de grado."</p>
+        <p class="font-bold text-white text-xs">— Mariana T. <span class="text-slate-500 font-normal">· México 🇲🇽</span></p>
+      </div>
+    </div>
+    <div class="mt-10 text-center">
+      <a href="#oferta-final" class="inline-block bg-purple-600 hover:bg-purple-500 text-white font-extrabold text-sm md:text-base py-4 px-8 rounded-full shadow-[0_0_25px_rgba(168,85,247,0.4)] hover:scale-105 transition-all duration-300 cursor-pointer">
+        👉 Sí, quiero agregar el Sistema a mi orden
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="py-10 px-4 bg-[#0a0a0a]">
+  <div class="max-w-lg mx-auto fade-in">
+    <div class="rounded-2xl border border-purple-500/20 bg-purple-500/5 p-6 text-center">
+      <div class="text-4xl font-extrabold text-purple-400 mb-1">7 DÍAS</div>
+      <p class="font-bold text-white mb-3">GARANTÍA TOTAL</p>
+      <p class="text-slate-400 text-sm leading-relaxed">Si lo aplicas y no consigues resultados, te devolvemos el 100% sin preguntas. Punto.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="py-10 px-4 bg-[#111111]">
+  <div class="max-w-xl mx-auto text-center fade-in">
+    <p class="text-base font-extrabold text-white mb-2">Esta oferta desaparece cuando el contador llegue a cero.</p>
+    <p class="text-slate-500 text-xs mb-5">No vuelve a aparecer en ninguna otra página.</p>
+    <div class="flex justify-center items-center gap-2 font-mono font-bold text-2xl mb-4">
+      <span id="cdMin" class="rounded-lg px-4 py-2 min-w-[56px] text-center text-black" style="background:hsl(270,80%,65%)">10</span>
+      <span style="color:hsl(270,80%,65%)">:</span>
+      <span id="cdSec" class="rounded-lg px-4 py-2 min-w-[56px] text-center text-black" style="background:hsl(270,80%,65%)">00</span>
+      <div class="ml-2 text-xs font-sans font-normal text-slate-400 text-left"><p>Min</p><p>Seg</p></div>
+    </div>
+    <p id="spotsLeft" class="text-sm font-bold text-red-400 anim-scarcity"></p>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="oferta-final" class="py-12 px-4 bg-[#0a0a0a]">
+  <div class="max-w-lg mx-auto fade-in">
+    <div class="rounded-3xl border-2 border-purple-500 bg-[#1a1a1a] p-8 relative">
+      <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-500 text-white font-bold rounded-full px-4 py-1 text-xs whitespace-nowrap">⚡ OFERTA EXCLUSIVA PARA COMPRADORES</span>
+
+      <div class="text-center mt-2 mb-6">
+        <p class="text-xs text-purple-400 uppercase tracking-wider font-semibold mb-1">Descarga inmediata</p>
+        <h3 class="text-xl font-extrabold text-white mb-4">El Sublimador Rentable</h3>
+        
+        <div class="relative w-full max-w-[260px] mx-auto mb-6">
+          <div class="absolute -inset-1 bg-purple-500/20 rounded-xl blur-xl"></div>
+          <img src="https://res.cloudinary.com/daijidw3t/image/upload/v1780596606/ChatGPT-Image-4-jun-2026_-13_07_26_ogvwyq.webp" alt="Mockup El Sublimador Rentable" class="relative w-full h-auto drop-shadow-2xl hover:scale-105 transition-transform duration-500 object-contain rounded-lg"/>
+        </div>
+
+        <p class="text-xs text-slate-500 line-through">$29 USD valor real</p>
+        <div class="flex items-end justify-center gap-1">
+          <span class="text-5xl font-extrabold text-purple-400">$6.99</span>
+          <span class="text-slate-400 mb-1">pago único</span>
+        </div>
+        <span class="inline-block mt-2 bg-red-500/20 text-red-400 text-xs font-bold px-3 py-1 rounded-full">-76% DESCUENTO FINAL</span>
+      </div>
+
+      <!-- Features ultra compactas -->
+      <ul class="space-y-2 mb-6" id="ff"></ul>
+
+      <p class="anim-soft-pulse text-yellow-300 text-xs font-bold text-center mb-4">🛡️ 7 días de garantía — 100% de devolución sin preguntas</p>
+
+      <div id="hotmart-sales-funnel" class="w-full"></div>
+
+      <button onclick="window.location.href='#'" class="w-full mt-4 text-[11px] text-slate-600 hover:text-slate-500 transition-colors underline bg-transparent border-none cursor-pointer">
+        No gracias, prefiero seguir buscando clientes sin un sistema
+      </button>
+
+      <p class="text-[10px] text-slate-500 text-center mt-3">🔒 Pago 100% seguro · Descarga inmediata · Acceso de por vida</p>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-white/10 py-6 px-4 bg-[#111111]">
+  <p class="text-xs text-slate-700 text-center">El Sublimador Rentable — Para sublimadores que quieren convertir sus diseños en ingresos reales.</p>
+</footer>
+
+<script>
+  // Features
+  const FF=['Sistema completo de 14 días con tareas diarias exactas','Scripts de WhatsApp listos para copiar y pegar','6 canales de clientes locales con argumentos de venta','Cómo manejar las 5 objeciones más comunes','Fórmula de precios con márgenes reales para LATAM','Sistema de referidos para escalar sin publicidad','Descarga inmediata · Acceso de por vida'];
+  document.getElementById('ff').innerHTML=FF.map(f=>`<li class="flex items-start gap-2 text-sm text-slate-300"><span class="text-purple-400 shrink-0 mt-0.5">✓</span><span>${f}</span></li>`).join('');
+
+  // Countdown
+  const stored=sessionStorage.getItem('vecindario_end');
+  let endTs=stored?parseInt(stored):Date.now()+10*60*1000;
+  if(!stored)sessionStorage.setItem('vecindario_end',endTs.toString());
+  const cdMin=document.getElementById('cdMin'),cdSec=document.getElementById('cdSec');
+  function tick(){const left=Math.max(0,Math.floor((endTs-Date.now())/1000));cdMin.textContent=String(Math.floor(left/60)).padStart(2,'0');cdSec.textContent=String(left%60).padStart(2,'0');}
+  tick();setInterval(tick,1000);
+
+  // Spots
+  document.getElementById('spotsLeft').textContent=`Solo disponible para ${Math.floor(4+Math.random()*4)} personas más`;
+
+  // Fade observer
+  const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');io.unobserve(x.target)}}),{rootMargin:'-40px'});
+  document.querySelectorAll('.fade-in').forEach(el=>io.observe(el));
+
+  // Hotmart
+  (function(){const s=document.createElement('script');s.src='https://checkout.hotmart.com/lib/hotmart-checkout-elements.js';s.async=true;s.onload=function(){if(window.checkoutElements){try{window.checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')}catch(e){console.error(e)}}};document.head.appendChild(s)})();
+</script>
+</body>
+</html>
